@@ -1,0 +1,31 @@
+[
+    {
+        "id": "T1",
+        "title": "پردازش تصویر",
+        "student_id": "S4001",
+        "course_id": "C201",
+        "status": "دفاع شده",
+        "submission_date": "2025-04-27",
+        "approval_date": "2025-04-27",
+        "defense_date": "2025-09-27",
+        "files": {
+            "abstract": "پردازش تصویر",
+            "keywords": [
+                "هوش مصنوعی"
+            ],
+            "pdf_path": "uploads/S4001.pdf",
+            "cover_image_path": "",
+            "last_page_image_path": ""
+        },
+        "reviewers": {
+            "internal_reviewer_id": "P1005",
+            "external_reviewer_id": "P1005"
+        },
+        "grades": {
+            "internal_reviewer_grade": 18.0,
+            "external_reviewer_grade": 16.0,
+            "final_grade": 19.0
+        },
+        "defense_result": "دفاع"
+    }
+]

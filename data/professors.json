@@ -1,0 +1,71 @@
+[
+    {
+        "id": "P1001",
+        "password": "pass1001",
+        "name": "دکتر علی حسینی",
+        "department": "مهندسی کامپیوتر",
+        "courses": [
+            "پایان نامه"
+        ],
+        "guidance_capacity": 5,
+        "review_capacity": 10,
+        "guidance_load": 4,
+        "review_load": 0
+    },
+    {
+        "id": "P1002",
+        "password": "pass1002",
+        "name": "دکتر فاطمه رضایی",
+        "department": "علوم داده",
+        "courses": [
+            "یادگیری ماشین",
+            "پایان نامه"
+        ],
+        "guidance_capacity": 5,
+        "review_capacity": 10,
+        "guidance_load": 2,
+        "review_load": 0
+    },
+    {
+        "id": "P1003",
+        "password": "pass1003",
+        "name": "دکتر محمد کریمی",
+        "department": "مهندسی کامپیوتر",
+        "courses": [
+            "هوش مصنوعی",
+            "پایان نامه"
+        ],
+        "guidance_capacity": 5,
+        "review_capacity": 10,
+        "guidance_load": 0,
+        "review_load": 1
+    },
+    {
+        "id": "P1004",
+        "password": "pass1004",
+        "name": "دکتر نازنین محمدی",
+        "department": "مهندسی کامپیوتر",
+        "courses": [
+            "هوش مصنوعی",
+            "پایان نامه"
+        ],
+        "guidance_capacity": 5,
+        "review_capacity": 10,
+        "guidance_load": 0,
+        "review_load": 0
+    },
+    {
+        "id": "P1005",
+        "password": "pass1005",
+        "name": "دکتر نازیلا نوری",
+        "department": "علوم داده",
+        "courses": [
+            "پردازش زبان طبیعی",
+            "پایان نامه"
+        ],
+        "guidance_capacity": 5,
+        "review_capacity": 10,
+        "guidance_load": 0,
+        "review_load": 2
+    }
+]

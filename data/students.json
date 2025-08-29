@@ -1,0 +1,33 @@
+[
+    {
+        "id": "S4001",
+        "password": "pass4001",
+        "name": "محمدرضا کریمی",
+        "department": "مهندسی کامپیوتر",
+        "thesis_requests": [
+            {
+                "course_id": "C101",
+                "submission_date": "2025-08-27",
+                "status": "در انتظار تأیید"
+            },
+            {
+                "course_id": "C201",
+                "submission_date": "2025-08-27",
+                "status": "Pending Professor Approval"
+            },
+            {
+                "course_id": "C201",
+                "submission_date": "2025-08-27",
+                "status": "تایید شده",
+                "approval_date": "2025-08-27"
+            }
+        ]
+    },
+    {
+        "id": "S4002",
+        "password": "pass4002",
+        "name": "سارا احمدی",
+        "department": "علوم داده",
+        "thesis_requests": []
+    }
+]
